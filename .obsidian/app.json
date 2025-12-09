@@ -1,0 +1,7 @@
+{
+  "strictLineBreaks": true,
+  "newLinkFormat": "relative",
+  "alwaysUpdateLinks": true,
+  "useMarkdownLinks": true,
+  "attachmentFolderPath": "Assets"
+}
